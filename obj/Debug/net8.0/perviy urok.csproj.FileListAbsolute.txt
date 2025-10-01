@@ -1,0 +1,14 @@
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\bin\Debug\net8.0\perviy urok.exe
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\bin\Debug\net8.0\perviy urok.deps.json
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\bin\Debug\net8.0\perviy urok.runtimeconfig.json
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\bin\Debug\net8.0\perviy urok.dll
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\bin\Debug\net8.0\perviy urok.pdb
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.AssemblyInfoInputs.cache
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.AssemblyInfo.cs
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.csproj.CoreCompileInputs.cache
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.dll
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\refint\perviy urok.dll
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.pdb
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\perviy urok.genruntimeconfig.cache
+C:\Users\Mokhitobon\OneDrive\Desktop\perviy urok\obj\Debug\net8.0\ref\perviy urok.dll
